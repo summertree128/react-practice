@@ -1,16 +1,16 @@
-import { useState } from 'react'
+import { useState } from 'react';
 
 function TaskForm({ onAdd }) {
-  const [title, setTitle] = useState('')
+  const [title, setTitle] = useState('');
 
   function handleSubmit(event) {
-    event.preventDefault()
+    event.preventDefault();
 
-    const trimmedTitle = title.trim()
-    if (trimmedTitle === '') return
+    const trimmedTitle = title.trim();
+    if (trimmedTitle === '') return;
 
-    onAdd(trimmedTitle)
-    setTitle('')
+    onAdd(trimmedTitle);
+    setTitle('');
   }
 
   return (
@@ -22,7 +22,7 @@ function TaskForm({ onAdd }) {
       />
       <button type="submit">追加</button>
     </form>
-  )
+  );
 }
 
-export default TaskForm
+export default TaskForm;

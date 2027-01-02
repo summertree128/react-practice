@@ -1,12 +1,12 @@
-import { useState } from 'react'
-import TaskForm from './TaskForm.jsx'
-import TaskList from './TaskList.jsx'
+import { useState } from 'react';
+import TaskForm from './TaskForm.jsx';
+import TaskList from './TaskList.jsx';
 
 function App() {
-  const [tasks, setTasks] = useState([])
+  const [tasks, setTasks] = useState([]);
 
   function handleAdd(title) {
-    setTasks([...tasks, { id: crypto.randomUUID(), title, completed: false }])
+    setTasks([...tasks, { id: crypto.randomUUID(), title, completed: false }]);
   }
 
   function handleToggle(id) {
@@ -14,11 +14,11 @@ function App() {
       tasks.map((task) =>
         task.id === id ? { ...task, completed: !task.completed } : task,
       ),
-    )
+    );
   }
 
   function handleDelete(id) {
-    setTasks(tasks.filter((task) => task.id !== id))
+    setTasks(tasks.filter((task) => task.id !== id));
   }
 
   return (
@@ -27,7 +27,7 @@ function App() {
       <TaskForm onAdd={handleAdd} />
       <TaskList tasks={tasks} onToggle={handleToggle} onDelete={handleDelete} />
     </main>
-  )
+  );
 }
 
-export default App
+export default App;

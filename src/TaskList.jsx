@@ -1,9 +1,9 @@
 function TaskList({ tasks, onToggle, onDelete }) {
   if (tasks.length === 0) {
-    return <p>タスクはまだありません</p>
+    return <p>タスクはまだありません</p>;
   }
 
-  const completedCount = tasks.filter((task) => task.completed).length
+  const completedCount = tasks.filter((task) => task.completed).length;
 
   return (
     <>
@@ -28,7 +28,7 @@ function TaskList({ tasks, onToggle, onDelete }) {
         ))}
       </ul>
     </>
-  )
+  );
 }
 
-export default TaskList
+export default TaskList;
