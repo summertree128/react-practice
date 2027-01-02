@@ -1,5 +1,5 @@
 body {
-  max-width: 480px;
+  max-width: 640px;
   margin: 40px auto;
   padding: 0 16px;
   font-family: sans-serif;
@@ -21,4 +21,24 @@ li {
 .completed {
   color: #aaa;
   text-decoration: line-through;
+}
+
+main {
+  padding: 16px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+.dark {
+  background: #333;
+  color: #fff;
 }

@@ -1,4 +1,9 @@
+import { useContext } from 'react';
+import { ThemeContext } from './ThemeContext.js';
+
 function TaskList({ tasks, onToggle, onDelete }) {
+  const { isDark } = useContext(ThemeContext);
+
   if (tasks.length === 0) {
     return <p>タスクはまだありません</p>;
   }
@@ -10,7 +15,7 @@ function TaskList({ tasks, onToggle, onDelete }) {
       <p>
         全 {tasks.length} 件 / 完了 {completedCount} 件
       </p>
-      <ul>
+      <ul className={isDark ? 'dark' : ''}>
         {tasks.map((task) => (
           <li key={task.id}>
             <label className={task.completed ? 'completed' : ''}>
